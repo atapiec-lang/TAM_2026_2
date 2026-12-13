@@ -15,6 +15,6 @@ En este cuaderno reúno mi trabajo del semestre. A través de ejercicios y exper
 | [Parciales](./Parciales/) | Evaluaciones, procedimientos y soluciones. |
 | [Actividades](./Actividades/) | Ejercicios, laboratorios y cuadernos de práctica. |
 | [Talleres](./Talleres/) | Talleres resueltos durante el semestre. |
-| [Proyecto final](./Proyecto_Final/) | Planteamiento del problema, código y análisis de resultados. |
+| [Proyecto final](./Proyecto_Final/) | [PolloSmart-AI](./Proyecto_Final/PolloSmart-AI/) · Gestión de pedidos y análisis de ventas. |
 
 Los parciales, las actividades y los talleres corresponden al trabajo conjunto con [@avalenciacu](https://github.com/avalenciacu). Puedes consultar la [versión original de estos materiales](https://github.com/avalenciacu/TAM_2026-2/tree/30f3ae1391c7a5d89091f3e29b722f65ba6c38b7).
